@@ -1,0 +1,5 @@
+model,right
+Logistic regression,72.41482704814513
+Decision tree,77.5819455456972
+Random forest,78.70479780103193
+Gradient boosting,78.96946482900073

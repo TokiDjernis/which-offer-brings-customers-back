@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it like this."
+title: "Which offer brings customers back? An analysis of offers in simulated Starbucks Rewards data"
+type: software
+authors:
+  - family-names: Djernis
+    given-names: Toki
+date-released: 2027-01-01
+url: "https://github.com/TokiDjernis/which-offer-brings-customers-back"
+license: MIT
